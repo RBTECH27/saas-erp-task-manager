@@ -1,0 +1,51 @@
+<!-- =========================
+     REGISTER PAGE WRAPPER
+     ========================= -->
+<div class="container">
+
+  <!-- =========================
+       TITLE
+       ========================= -->
+  <h1>Register</h1>
+
+  <!-- =========================
+       NAME INPUT
+       ========================= -->
+  <input
+    type="text"
+    placeholder="Name"
+    [(ngModel)]="name"
+    autocomplete="name"
+  >
+
+  <!-- =========================
+       EMAIL INPUT
+       ========================= -->
+  <input
+    type="email"
+    placeholder="Email"
+    [(ngModel)]="email"
+    autocomplete="email"
+  >
+
+  <!-- =========================
+       PASSWORD INPUT
+       ========================= -->
+  <input
+    type="password"
+    placeholder="Password"
+    [(ngModel)]="password"
+    autocomplete="new-password"
+  >
+
+  <!-- =========================
+       SUBMIT BUTTON
+       ========================= -->
+  <button
+    (click)="register()"
+    [disabled]="!name || !email || !password"
+  >
+    Register
+  </button>
+
+</div>

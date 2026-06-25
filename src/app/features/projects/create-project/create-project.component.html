@@ -1,0 +1,67 @@
+
+/* Main page container used to center the form */
+<div class="container">
+
+  <!-- Form container with glassmorphism UI style -->
+  <div class="form-box">
+
+    <!-- Page title -->
+    <h1>Project Creation</h1>
+
+    <!-- Project name input field -->
+    <input
+      type="text"
+      placeholder="Project Name"
+      [(ngModel)]="project.name">
+
+    <!-- Project description input field -->
+    <textarea
+      placeholder="Description"
+      [(ngModel)]="project.description">
+    </textarea>
+
+    <!-- Project budget input field -->
+    <input
+      type="number"
+      placeholder="Budget"
+      [(ngModel)]="project.budget">
+
+    <!-- Project status selector -->
+    <select [(ngModel)]="project.status">
+      <option value="active">Active</option>
+      <option value="paused">Paused</option>
+      <option value="completed">Completed</option>
+      <option value="archived">Archived</option>
+    </select>
+
+    <!-- Project priority selector -->
+    <select [(ngModel)]="project.priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+      <option value="urgent">Urgent</option>
+    </select>
+
+    <!-- Project start date -->
+    <input
+      type="date"
+      [(ngModel)]="project.start_date">
+
+    <!-- Project end date -->
+    <input
+      type="date"
+      [(ngModel)]="project.end_date">
+
+    <!-- Submit button to create project -->
+    <button (click)="createProject()">
+      Create Project
+    </button>
+
+    <!-- Navigation button to return to previous page -->
+    <button class="back-btn" (click)="goBack()">
+      Back
+    </button>
+
+  </div>
+
+</div>

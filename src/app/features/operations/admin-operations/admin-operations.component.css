@@ -1,0 +1,105 @@
+/* =========================
+   ADMIN DASHBOARD CONTAINER
+========================= */
+.container {
+  min-height: 100vh;
+  padding: 40px;
+
+  /* SaaS dark gradient background */
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* =========================
+   HEADER SECTION
+========================= */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* TITLE */
+.header h1 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+/* SUBTITLE */
+.header p {
+  color: #cbd5e1;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+/* =========================
+   LOGOUT BUTTON
+========================= */
+.logout {
+  margin-top: 15px;
+  padding: 12px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #ef4444;
+  color: white;
+
+  cursor: pointer;
+  font-weight: bold;
+
+  transition: all 0.2s ease;
+}
+
+/* HOVER EFFECT */
+.logout:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   GRID LAYOUT (MENU CARDS)
+========================= */
+.grid {
+  max-width: 1000px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 20px;
+}
+
+/* =========================
+   GRID BUTTONS (CARDS)
+========================= */
+.grid button {
+  padding: 30px;
+
+  border: none;
+  border-radius: 15px;
+
+  background: #2563eb;
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  transition: all 0.25s ease;
+
+  /* card-like effect */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* HOVER EFFECT (SAAS STYLE) */
+.grid button:hover {
+  background: #1d4ed8;
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}

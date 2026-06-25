@@ -1,0 +1,183 @@
+
+/* =========================
+   ERP GLOBAL LAYOUT
+   ========================= */
+.container {
+  max-width: 1100px;
+
+  margin: 40px auto;
+  padding: 24px;
+
+  font-family: "Inter", Arial, sans-serif;
+
+  /* clean SaaS background */
+  background: #f6f8fc;
+
+  min-height: 100vh;
+}
+
+/* =========================
+   PAGE TITLE
+   ========================= */
+h1 {
+  text-align: center;
+
+  margin-bottom: 25px;
+
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* =========================
+   BACK BUTTON (NAVIGATION)
+   ========================= */
+.back-btn {
+  background: #0f172a;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  padding: 10px 16px;
+
+  cursor: pointer;
+  font-weight: 500;
+
+  /* smooth interaction */
+  transition: all 0.2s ease;
+
+  /* soft elevation */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.back-btn:hover {
+  background: #1e293b;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   PRIMARY ACTION BUTTON
+   ========================= */
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  padding: 10px 14px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.2);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+}
+
+/* =========================
+   TABLE WRAPPER (IMPORTANT UX UPGRADE)
+   ========================= */
+table {
+  width: 100%;
+
+  margin-top: 20px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+
+  background: white;
+
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* =========================
+   TABLE HEADER
+   ========================= */
+th {
+  background: #0f172a;
+  color: white;
+
+  padding: 14px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-align: center;
+}
+
+/* =========================
+   TABLE CELLS
+   ========================= */
+td {
+  padding: 14px;
+
+  text-align: center;
+
+  border-bottom: 1px solid #f1f5f9;
+
+  color: #334155;
+  font-size: 14px;
+}
+
+/* =========================
+   ROW HOVER (UX FEEDBACK)
+   ========================= */
+tr:hover td {
+  background: #f8fafc;
+  transition: 0.2s ease;
+}
+
+/* =========================
+   EMPTY STATE
+   ========================= */
+p {
+  text-align: center;
+
+  margin-top: 20px;
+
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* =========================
+   STATUS BADGES (ERP STANDARD)
+   ========================= */
+.status {
+  display: inline-block;
+
+  padding: 6px 10px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* pending */
+.status.pending {
+  background: #fef9c3;
+  color: #92400e;
+}
+
+/* approved */
+.status.approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* rejected */
+.status.rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}

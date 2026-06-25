@@ -1,0 +1,43 @@
+<div class="container">
+
+  <div class="header">
+    <h1>Employee Workspace</h1>
+    <p>Manage your tasks, projects and requests</p>
+
+    <button class="logout" (click)="logout()">
+      🚪 Logout
+    </button>
+  </div>
+
+  <div class="grid">
+
+    <!-- TASKS -->
+    <button class="card-btn" (click)="goTo('/tasks/create')">
+      ➕ Create Task
+    </button>
+
+    <button class="card-btn" (click)="goTo('/tasks')">
+      📋 My Tasks
+    </button>
+
+    <!-- PROJECTS -->
+    <button class="card-btn" (click)="goTo('/projects/create')">
+      ➕ Create Project
+    </button>
+
+    <button class="card-btn" (click)="goTo('/projects')">
+      📁 My Projects
+    </button>
+
+    <!-- PURCHASE REQUESTS -->
+    <button class="card-btn" (click)="goTo('/purchase-requests/create')">
+      🛒 Create Request
+    </button>
+
+    <button class="card-btn" (click)="goTo('/purchase-requests')">
+      📦 My Requests
+    </button>
+
+  </div>
+
+</div>

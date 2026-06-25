@@ -1,0 +1,74 @@
+<div class="page">
+
+  <div class="card">
+
+    <h1>💰 Create Purchase Request</h1>
+
+    <form (ngSubmit)="createPR()" class="form">
+
+      <div class="row">
+        <input
+          type="text"
+          placeholder="Title"
+          [(ngModel)]="pr.title"
+          name="title"
+          required
+        />
+      </div>
+
+      <div class="row">
+        <textarea
+          placeholder="Description"
+          [(ngModel)]="pr.description"
+          name="description"
+        ></textarea>
+      </div>
+
+      <div class="row grid-2">
+
+        <input
+          type="number"
+          placeholder="Amount (€)"
+          [(ngModel)]="pr.amount"
+          name="amount"
+          required
+        />
+
+        <select [(ngModel)]="pr.priority" name="priority">
+          <option value="low">🟢 Low</option>
+          <option value="medium">🟡 Medium</option>
+          <option value="high">🔴 High</option>
+        </select>
+
+      </div>
+
+      <div class="row">
+
+        <select [(ngModel)]="pr.project_id" name="project_id" required>
+          <option [ngValue]="null">📁 Select Project</option>
+
+          <option *ngFor="let p of projects" [ngValue]="p.id">
+            {{ p.name }}
+          </option>
+
+        </select>
+
+      </div>
+
+      <div class="actions">
+
+        <button type="submit" class="btn primary">
+          Create Request
+        </button>
+
+        <button type="button" class="btn danger" (click)="goBack()">
+          Cancel
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</div>

@@ -1,0 +1,52 @@
+<div class="container">
+
+  <!-- BACK BUTTON -->
+  <button class="back-btn" (click)="goBack()">
+    ← Back
+  </button>
+
+  <!-- TITLE -->
+  <h1>📈 Employee Performance Ranking</h1>
+
+  <p class="subtitle">
+    Employees sorted from most to least performant
+  </p>
+
+  <!-- LOADING -->
+  <div *ngIf="loading" class="loading">
+    ⏳ Loading performance data...
+  </div>
+
+  <!-- TABLE -->
+  <table *ngIf="!loading">
+
+    <thead>
+      <tr>
+        <th>Employee ID</th>
+        <th>Total Tasks</th>
+        <th>On Time</th>
+        <th>Late</th>
+        <th>Failed</th>
+        <th>Score</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let p of performances">
+
+        <td>{{ p.employee_id }}</td>
+        <td>{{ p.total_tasks }}</td>
+        <td>{{ p.completed_on_time }}</td>
+        <td>{{ p.completed_late }}</td>
+        <td>{{ p.failed_tasks }}</td>
+
+        <td>
+          <span class="score">{{ p.score }}</span>
+        </td>
+
+      </tr>
+    </tbody>
+
+  </table>
+
+</div>

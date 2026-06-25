@@ -1,0 +1,48 @@
+<!-- =========================
+     LOGIN PAGE WRAPPER
+     ========================= -->
+<div class="login-container">
+
+  <!-- =========================
+       LOGIN CARD
+       ========================= -->
+  <div class="container">
+
+    <!-- =========================
+         TITLE
+         ========================= -->
+    <h1>Login</h1>
+
+    <!-- =========================
+         EMAIL INPUT
+         ========================= -->
+    <input
+      type="email"
+      placeholder="Email"
+      [(ngModel)]="email"
+      autocomplete="email"
+    >
+
+    <!-- =========================
+         PASSWORD INPUT
+         ========================= -->
+    <input
+      type="password"
+      placeholder="Password"
+      [(ngModel)]="password"
+      autocomplete="current-password"
+    >
+
+    <!-- =========================
+         SUBMIT BUTTON
+         ========================= -->
+    <button
+      (click)="login()"
+      [disabled]="!email || !password"
+    >
+      Login
+    </button>
+
+  </div>
+
+</div>

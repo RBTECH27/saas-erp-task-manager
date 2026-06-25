@@ -1,0 +1,78 @@
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>👥 Users Dashboard</h1>
+    <p>Manage your users easily</p>
+  </div>
+
+  <!-- BACK BUTTONS -->
+  <div class="top-actions">
+    <button class="back-btn" (click)="goBack()">
+      ⬅ Browser Back
+    </button>
+
+    <button class="reset-btn" (click)="resetView()">
+      🔄 Reset View
+    </button>
+  </div>
+
+  <!-- ACTIONS -->
+  <div class="actions">
+    <button (click)="loadAllUsers()">
+      👥 Load All Users
+    </button>
+
+    <button (click)="loadUserById(1)">
+      🔍 Get User #1
+    </button>
+  </div>
+
+  <!-- LOADING -->
+  <div class="loading" *ngIf="loading">
+    ⏳ Loading...
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="card">
+      <h2>{{ users.length }}</h2>
+      <span>Users</span>
+    </div>
+
+    <div class="card">
+      <h2>{{ selectedUser ? 1 : 0 }}</h2>
+      <span>Selected</span>
+    </div>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-container" *ngIf="users.length > 0">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let user of users; trackBy: trackById">
+          <td>{{ user.id }}</td>
+          <td>{{ user.name }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SINGLE USER -->
+  <div class="single" *ngIf="selectedUser">
+    <h3>Selected User</h3>
+
+    <div class="user-card">
+      <p><strong>ID:</strong> {{ selectedUser.id }}</p>
+      <p><strong>Name:</strong> {{ selectedUser.name }}</p>
+    </div>
+  </div>
+
+</div>

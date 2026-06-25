@@ -1,0 +1,105 @@
+
+/* Main container for the projects dashboard layout */
+<div class="container">
+
+  <!-- Navigation button to return to previous screen -->
+  <button class="back-btn" (click)="goBack()">
+    Back
+  </button>
+
+  <!-- Page title -->
+  <h1>Projects Dashboard</h1>
+
+  <!-- Loading state displayed while fetching data from API -->
+  <p *ngIf="loading">Loading...</p>
+
+  <!-- Dashboard statistics section -->
+  <div class="stats">
+
+    <!-- Total number of projects -->
+    <div class="card">
+      <h2>{{ (projects || []).length }}</h2>
+      <span>Projects</span>
+    </div>
+
+    <!-- Total number of tasks across all projects -->
+    <div class="card">
+      <h2>
+        {{ (projects || []).reduce((sum, p) => sum + ((p.tasks || []).length), 0) }}
+      </h2>
+      <span>Total Tasks</span>
+    </div>
+
+  </div>
+
+  <!-- Projects data table -->
+  <table>
+
+    <!-- Table header -->
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Budget</th>
+        <th>Status</th>
+        <th>Priority</th>
+        <th>Tasks</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <!-- Table body rendering project list -->
+    <tbody>
+
+      <!-- Loop through projects list -->
+      <tr *ngFor="let project of projects; trackBy: trackById">
+
+        <!-- Project ID -->
+        <td>{{ project?.id }}</td>
+
+        <!-- Project name -->
+        <td>{{ project?.name }}</td>
+
+        <!-- Project budget -->
+        <td>{{ project?.budget || 0 }} €</td>
+
+        <!-- Project status -->
+        <td>
+          <span class="status">
+            {{ project?.status }}
+          </span>
+        </td>
+
+        <!-- Project priority level -->
+        <td>{{ project?.priority }}</td>
+
+        <!-- Number of tasks in project -->
+        <td>
+          {{ (project?.tasks || []).length }}
+        </td>
+
+        <!-- Action buttons for editing or deleting project -->
+        <td class="actions">
+
+          <button class="edit-btn" (click)="updateProject(project)">
+            Edit
+          </button>
+
+          <button class="delete-btn" (click)="deleteProject(project.id)">
+            Delete
+          </button>
+
+        </td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+  <!-- Empty state displayed when no projects exist -->
+  <p *ngIf="!loading && (projects || []).length === 0">
+    No projects found
+  </p>
+
+</div>

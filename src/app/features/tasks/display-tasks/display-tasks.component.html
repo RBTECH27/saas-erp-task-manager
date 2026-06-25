@@ -1,0 +1,67 @@
+<div class="container">
+
+  <!-- BACK BUTTON -->
+  <button class="back-btn" (click)="goBack()">
+    ← Back
+  </button>
+  
+  <h1>📋 Tasks Dashboard</h1>
+
+  <!-- LOADING -->
+  <p *ngIf="loading">⏳ Loading...</p>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="card">
+      <h2>{{ tasks.length }}</h2>
+      <span>Tasks</span>
+    </div>
+  </div>
+
+  <!-- TABLE -->
+  <table *ngIf="tasks.length > 0">
+
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Description</th>
+        <th>Status</th>
+        <th>Priority</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let task of tasks; trackBy: trackById">
+
+        <td>{{ task.id }}</td>
+        <td>{{ task.title }}</td>
+        <td>{{ task.description }}</td>
+        <td>{{ task.status }}</td>
+        <td>{{ task.priority }}</td>
+
+        <!-- ACTIONS -->
+        <td class="actions">
+
+          <button class="edit-btn" (click)="updateTask(task)">
+            ✏️ Edit
+          </button>
+
+          <button class="delete-btn" (click)="deleteTask(task.id)">
+            🗑 Delete
+          </button>
+
+        </td>
+
+      </tr>
+    </tbody>
+
+  </table>
+
+  <!-- EMPTY STATE -->
+  <p *ngIf="!loading && tasks.length === 0">
+    No tasks found
+  </p>
+
+</div>

@@ -1,0 +1,63 @@
+<!-- =========================
+     DASHBOARD CONTAINER
+     ========================= -->
+<div class="container">
+
+  <!-- =========================
+       BACK BUTTON
+       ========================= -->
+  <button class="back-btn" (click)="goBack()">
+    ← Back
+  </button>
+
+  <!-- =========================
+       TITLE
+       ========================= -->
+  <h1>📊 Company Statistics Dashboard</h1>
+
+  <!-- =========================
+       LOADING STATE
+       ========================= -->
+  <div *ngIf="loading" class="loading">
+    ⏳ Loading analytics...
+  </div>
+
+  <!-- =========================
+       DASHBOARD GRID
+       ========================= -->
+  <div class="grid" *ngIf="!loading">
+
+    <!-- =========================
+         TASKS CARD
+         ========================= -->
+    <div class="card">
+      <h3>📋 Tasks</h3>
+      <canvas #taskCanvas></canvas>
+    </div>
+
+    <!-- =========================
+         PROJECTS CARD
+         ========================= -->
+    <div class="card">
+      <h3>📁 Projects</h3>
+      <canvas #projectCanvas></canvas>
+    </div>
+
+    <!-- =========================
+         PURCHASE REQUESTS CARD
+         ========================= -->
+    <div class="card">
+      <h3>💰 Purchase Requests</h3>
+      <canvas #prCanvas></canvas>
+    </div>
+
+    <!-- =========================
+         PERFORMANCE CARD
+         ========================= -->
+    <div class="card">
+      <h3>🏆 Performance</h3>
+      <canvas #performanceCanvas></canvas>
+    </div>
+
+  </div>
+</div>

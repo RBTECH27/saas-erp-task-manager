@@ -1,0 +1,79 @@
+/* =========================
+   ADMIN OPERATIONS DASHBOARD
+========================= */
+<div class="container">
+
+  <!-- HEADER SECTION -->
+  <div class="header">
+
+    <!-- TITLE -->
+    <h1>Admin Operations</h1>
+
+    <!-- SUBTITLE -->
+    <p>Administration Dashboard</p>
+
+    <!-- LOGOUT ACTION -->
+    <button
+      class="logout"
+      type="button"
+      (click)="logout()"
+    >
+      🚪 Logout
+    </button>
+
+  </div>
+
+  <!-- GRID ACTIONS -->
+  <div class="grid">
+
+    <!-- =========================
+         TASK MANAGEMENT
+    ========================= -->
+
+    <button type="button" (click)="goTo('/tasks/create')">
+      ➕ Create Task
+    </button>
+
+    <button type="button" (click)="goTo('/tasks')">
+      📋 Display All Tasks
+    </button>
+
+    <!-- =========================
+         PROJECT MANAGEMENT
+    ========================= -->
+
+    <button type="button" (click)="goTo('/projects/create')">
+      ➕ Create Project
+    </button>
+
+    <button type="button" (click)="goTo('/projects')">
+      📁 Display All Projects
+    </button>
+
+    <!-- =========================
+         PURCHASE REQUESTS
+    ========================= -->
+
+    <button type="button" (click)="goTo('/purchase-requests/create')">
+      🛒 Create Purchase Request
+    </button>
+
+    <button type="button" (click)="goTo('/purchase-requests')">
+      📦 Manage Purchase Requests
+    </button>
+
+    <!-- =========================
+         ANALYTICS & PERFORMANCE
+    ========================= -->
+
+    <button type="button" (click)="goTo('/performance')">
+      📈 Employee Performance
+    </button>
+
+    <button type="button" (click)="goTo('/analytics/company')">
+      📊 Company Statistics
+    </button>
+
+  </div>
+
+</div>

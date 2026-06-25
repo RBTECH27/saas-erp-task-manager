@@ -1,0 +1,117 @@
+/* =========================
+   HOME CONTAINER (FULL SCREEN LANDING)
+========================= */
+.home-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Modern SaaS gradient */
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+
+  font-family: Arial, sans-serif;
+  color: #e2e8f0;
+}
+
+/* =========================
+   HERO SECTION (CENTER CARD)
+========================= */
+.hero {
+  text-align: center;
+  padding: 40px;
+  border-radius: 16px;
+
+  /* glassmorphism effect */
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+
+  max-width: 500px;
+  width: 90%;
+}
+
+/* =========================
+   TITLE
+========================= */
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #38bdf8;
+  font-weight: 700;
+}
+
+/* =========================
+   SUBTITLE
+========================= */
+.hero p {
+  font-size: 18px;
+  color: #94a3b8;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* =========================
+   BUTTON GROUP
+========================= */
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap; /* mobile safe */
+}
+
+/* =========================
+   BASE BUTTON (REUSABLE)
+========================= */
+.btn {
+  padding: 14px 28px;
+  font-size: 16px;
+
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  color: white;
+  transition: all 0.25s ease;
+
+  font-weight: 600;
+  min-width: 140px;
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+.btn-login {
+  background: #2563eb;
+}
+
+.btn-login:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   REGISTER BUTTON
+========================= */
+.btn-register {
+  background: #10b981;
+}
+
+.btn-register:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   DASHBOARD BUTTON
+========================= */
+.btn-dashboard {
+  background: #f59e0b;
+}
+
+.btn-dashboard:hover {
+  background: #d97706;
+  transform: translateY(-2px);
+}

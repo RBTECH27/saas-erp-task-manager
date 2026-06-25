@@ -1,0 +1,102 @@
+/* =========================
+   GLOBAL CONTAINER
+   ========================= */
+.container {
+  padding: 20px;
+}
+
+/* =========================
+   GRID LAYOUT (dashboard style)
+   ========================= */
+.grid {
+  display: grid;
+
+  /* 2 colonnes desktop */
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+}
+
+/* 📱 Responsive (important SaaS) */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================
+   CARD UI
+   ========================= */
+.card {
+  background: #ffffff;
+
+  padding: 20px;
+  border-radius: 12px;
+
+  /* meilleure profondeur visuelle */
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+
+  min-height: 300px;
+
+  /* transition pour hover future extension */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* effet SaaS moderne */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
+}
+
+/* =========================
+   CHART CANVAS FIX
+   ========================= */
+canvas {
+  width: 100% !important;
+
+  /* hauteur fixe pour éviter layout shift */
+  height: 250px !important;
+}
+
+/* =========================
+   BACK BUTTON (UX améliorée)
+   ========================= */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 10px 16px;
+
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+
+  border-radius: 10px;
+
+  font-weight: 600;
+  color: #334155;
+
+  cursor: pointer;
+
+  margin-bottom: 20px;
+
+  /* UX: transition fluide */
+  transition: all 0.2s ease;
+
+  /* légère profondeur */
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+
+/* hover plus moderne */
+.back-btn:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+
+  transform: translateX(-3px);
+}
+
+/* focus accessibilité (important) */
+.back-btn:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}

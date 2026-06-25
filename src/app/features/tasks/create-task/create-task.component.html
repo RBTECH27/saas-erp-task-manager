@@ -1,0 +1,45 @@
+<div class="container">
+
+  <div class="form-box">
+
+    <h1>Create Task</h1>
+
+    <!-- TITLE -->
+    <input
+      type="text"
+      [(ngModel)]="title"
+      placeholder="Task title"
+    />
+
+    <!-- DESCRIPTION -->
+    <textarea
+      [(ngModel)]="description"
+      placeholder="Task description"
+    ></textarea>
+
+    <!-- STATUS -->
+    <select [(ngModel)]="status">
+      <option value="todo">Todo</option>
+      <option value="in_progress">In Progress</option>
+      <option value="done">Done</option>
+    </select>
+
+    <!-- PRIORITY -->
+    <select [(ngModel)]="priority">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <!-- SUBMIT BUTTON -->
+    <button (click)="createTask()">
+      Create Task
+    </button>
+
+     <button class="back-btn" (click)="goBack()">
+      ← Back
+    </button>
+
+  </div>
+
+</div>
